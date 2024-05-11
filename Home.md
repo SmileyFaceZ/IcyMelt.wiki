@@ -2,5 +2,5 @@ Welcome to the IcyMelt wiki!
 
 # Documents
 * [[Class Diagram]]
-* [[[Domain Model]]
+* [[Domain Model]]
 * [[Sequence Diagram]]
