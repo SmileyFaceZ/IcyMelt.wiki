@@ -3,4 +3,6 @@ Welcome to the IcyMelt wiki!
 # Documents
 * [[Class Diagram]]
 * [[Domain Model]]
-* [[Sequence Diagram]]
+* [[Sequence Overview]]
+* [[Sequence Table]]
+* [[Use Case]]
